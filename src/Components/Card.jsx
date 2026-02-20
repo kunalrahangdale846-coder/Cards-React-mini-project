@@ -12,7 +12,7 @@ const Card = (props) => {
 
       <div className="center">
         <h2>{props.Array.companyName} <span id='days'>{props.Array.posted}</span></h2>
-        <h2>Senior UI/UX Designer</h2>
+        <h2>{props.Array.jobpost}</h2>
 
         <div>
           <button className="job">{props.Array.type}</button>
